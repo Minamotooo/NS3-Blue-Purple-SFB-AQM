@@ -2,14 +2,18 @@
 
 This document lists the files implemented/modified for BLUE, PURPLE, and SFB work in this code base.
 
-## Simulation and Experiment Drivers
+## Paper
+
+[Paper Link](https://www.researchgate.net/publication/3334841_The_BLUE_active_queue_management_algorithms)
+
+## Simulation and Experiment
 
 - `scratch/2105083.cc`
 - `scratch/sfb-test.cc`
 - `scratch/purple-test.cc`
 - `scratch/blue-test.cc`
 
-## Queue Discipline Implementations
+## Queue Implementations
 
 ### BLUE
 

@@ -1,0 +1,67 @@
+# -----------------------------
+# Build and generated artifacts
+# -----------------------------
+build/
+cmake-cache/
+.lock-ns3_linux_build
+
+# -----------------------------
+# Python caches / environments
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# -----------------------------
+# Editor/OS clutter
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Simulation generated traces and captures
+# -----------------------------
+*.pcap
+*.tr
+*.trace
+*PathlossTrace*.txt
+*Sinr*.txt
+*MacStats*.txt
+*Pdcp*.txt
+*Rlc*.txt
+*CtrlMsgsTrace*.txt
+RxPacketTrace.txt
+
+# -----------------------------
+# Generated result tables / figures
+# -----------------------------
+*.csv
+figs/
+modified/
+
+# -----------------------------
+# Keep your implementation files explicitly tracked
+# -----------------------------
+!README.md
+!2105083-README.md
+!README-IMPLEMENTED-FILES.md
+!plot.py
+
+!scratch/2105083.cc
+!scratch/sfb-test.cc
+!scratch/purple-test.cc
+!scratch/blue-test.cc
+
+!src/traffic-control/model/blue-queue-disc.cc
+!src/traffic-control/model/blue-queue-disc.h
+!src/traffic-control/model/purple-queue-disc.cc
+!src/traffic-control/model/purple-queue-disc.h
+!src/traffic-control/model/sfb-queue-disc.cc
+!src/traffic-control/model/sfb-queue-disc.h
